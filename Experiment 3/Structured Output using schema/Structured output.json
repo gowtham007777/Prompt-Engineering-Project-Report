@@ -1,0 +1,32 @@
+[
+  {
+    "name": "John",
+    "date": "2026-03-15",
+    "amount": 55000,
+    "currency": "INR"
+  },
+  {
+    "name": "Priya",
+    "date": "2026-04-02",
+    "amount": 249.99,
+    "currency": "USD"
+  },
+  {
+    "name": "Maria Lopez",
+    "date": "2026-11-07",
+    "amount": 1200.5,
+    "currency": "EUR"
+  },
+  {
+    "name": null,
+    "date": "2026-10-21",
+    "amount": 3499,
+    "currency": "INR"
+  },
+  {
+    "name": "Lina",
+    "date": "2026-05-05",
+    "amount": null,
+    "currency": null
+  }
+]
